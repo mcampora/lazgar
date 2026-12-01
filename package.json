@@ -24,7 +24,10 @@
     "@tootallnate/once": ">=3.0.1",
     "webpack-dev-server": "^4",
     "svgo": ">=2.8.3",
-    "node-forge": ">=1.4.1"
+    "node-forge": ">=1.4.1",
+    "websocket-driver": ">=0.8.0",
+    "webpack-dev-middleware": ">=7.4.6",
+    "cross-spawn": ">=7.1.0 <8"
   },
   "scripts": {
     "start": "react-scripts start",
